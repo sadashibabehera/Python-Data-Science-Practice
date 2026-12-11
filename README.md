@@ -3,4 +3,4 @@ A structured collection of Python data science practice problems, exercises, and
 Data visualization using Matplotlib and seaborn 
 Scikit Learn  Preprocessing 
 SQL,mongodb
-Power BI dashboar
+Power BI dashboard
